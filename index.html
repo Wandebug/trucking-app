@@ -304,11 +304,11 @@
       <div class="field" id="f-tripNo"><label class="req" data-i18n="tripNo">Trip number</label>
         <div class="help" data-i18n="hTripNo">Your trip number. Got a few? Separate them with commas.</div>
         <input id="tripNo" data-i18n-ph="tripNoPh" placeholder="e.g. 1024 or 1024, 1025" autocomplete="off"></div>
-      <div class="field" id="f-firstStop"><label class="req" data-i18n="firstStop">First stop address (loading/unloading)</label>
-        <div class="help" data-i18n="hFirstStop">Where the first pick-up or drop-off was.</div>
+      <div class="field" id="f-firstStop"><label class="req" data-i18n="firstStop">Start location</label>
+        <div class="help" data-i18n="hFirstStop">Where the driver started after the 9 hour break.</div>
         <input id="firstStop" data-i18n-ph="firstStopPh" placeholder="Street, city, country"></div>
-      <div class="field" id="f-lastStop"><label class="req" data-i18n="lastStop">Last stop address (loading/unloading)</label>
-        <div class="help" data-i18n="hLastStop">Where the last pick-up or drop-off was.</div>
+      <div class="field" id="f-lastStop"><label class="req" data-i18n="lastStop">End location</label>
+        <div class="help" data-i18n="hLastStop">Where the driver stopped for the 9 hour break.</div>
         <input id="lastStop" data-i18n-ph="lastStopPh" placeholder="Street, city, country"></div>
       <div class="field" id="f-startKm"><label class="req" data-i18n="startKm">Start KM</label>
         <div class="help" data-i18n="hStartKm">The km on your dashboard when you set off.</div>
@@ -1090,11 +1090,11 @@ function exportPayExcel(title,fnbase,rows,colKey){
 
 /* ===== START: auto-detect the phone's language ===== */
 (function(){var ov={
- en:{firstStop:'First stop address (loading/unloading)',hFirstStop:'Where the first pick-up or drop-off was.',firstStopPh:'Street, city, country',lastStop:'Last stop address (loading/unloading)',hLastStop:'Where the last pick-up or drop-off was.',lastStopPh:'Street, city, country'},
- nl:{firstStop:'Adres eerste stop (laden/lossen)',hFirstStop:'Waar de eerste stop was.',firstStopPh:'Straat, plaats, land',lastStop:'Adres laatste stop (laden/lossen)',hLastStop:'Waar de laatste stop was.',lastStopPh:'Straat, plaats, land'},
- pl:{firstStop:'Adres pierwszego przystanku (załadunek/rozładunek)',hFirstStop:'Gdzie był pierwszy przystanek.',firstStopPh:'Ulica, miasto, kraj',lastStop:'Adres ostatniego przystanku (załadunek/rozładunek)',hLastStop:'Gdzie był ostatni przystanek.',lastStopPh:'Ulica, miasto, kraj'},
- pt:{firstStop:'Morada da primeira paragem (carga/descarga)',hFirstStop:'Onde foi a primeira paragem.',firstStopPh:'Rua, cidade, país',lastStop:'Morada da última paragem (carga/descarga)',hLastStop:'Onde foi a última paragem.',lastStopPh:'Rua, cidade, país'},
- ro:{firstStop:'Adresa primei opriri (încărcare/descărcare)',hFirstStop:'Unde a fost prima oprire.',firstStopPh:'Stradă, oraș, țară',lastStop:'Adresa ultimei opriri (încărcare/descărcare)',hLastStop:'Unde a fost ultima oprire.',lastStopPh:'Stradă, oraș, țară'}
+ en:{firstStop:'Start location',hFirstStop:'Where the driver started after the 9 hour break.',firstStopPh:'Street, city, country',lastStop:'End location',hLastStop:'Where the driver stopped for the 9 hour break.',lastStopPh:'Street, city, country'},
+ nl:{firstStop:'Startlocatie',hFirstStop:'Waar de chauffeur begon na de pauze van 9 uur.',firstStopPh:'Straat, plaats, land',lastStop:'Eindlocatie',hLastStop:'Waar de chauffeur stopte voor de pauze van 9 uur.',lastStopPh:'Straat, plaats, land'},
+ pl:{firstStop:'Miejsce startu',hFirstStop:'Gdzie kierowca zaczął po 9-godzinnej przerwie.',firstStopPh:'Ulica, miasto, kraj',lastStop:'Miejsce zakończenia',hLastStop:'Gdzie kierowca zatrzymał się na 9-godzinną przerwę.',lastStopPh:'Ulica, miasto, kraj'},
+ pt:{firstStop:'Local de início',hFirstStop:'Onde o motorista começou após a pausa de 9 horas.',firstStopPh:'Rua, cidade, país',lastStop:'Local de fim',hLastStop:'Onde o motorista parou para a pausa de 9 horas.',lastStopPh:'Rua, cidade, país'},
+ ro:{firstStop:'Locul de start',hFirstStop:'Unde a început șoferul după pauza de 9 ore.',firstStopPh:'Stradă, oraș, țară',lastStop:'Locul de final',hLastStop:'Unde s-a oprit șoferul pentru pauza de 9 ore.',lastStopPh:'Stradă, oraș, țară'}
 };for(var L in ov){if(T[L])for(var k in ov[L])T[L][k]=ov[L][k];}})();
 (function(){var ov={
  en:{submitting:'Submitting, please wait…'},
