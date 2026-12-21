@@ -250,7 +250,10 @@
   #f-diesel.warn-on{outline:2px solid #f1b0a8;outline-offset:6px;border-radius:12px;}
   #screen-trip .card{padding:18px;}
   .trip-back{background:none;border:none;color:#11314f;font-weight:700;font-size:14px;cursor:pointer;padding:2px 0 12px;font-family:inherit;display:flex;align-items:center;gap:6px;}
-  #tripFrame{display:none;width:100%;height:82vh;border:0;border-radius:14px;background:#f6f2ea;}
+  #tripFrame{display:none;width:100%;flex:1 1 auto;min-height:0;height:auto;border:0;border-radius:14px;background:#f6f2ea;}
+  #screen-trip.active{position:fixed;inset:0;z-index:50;background:#f6f2ea;display:flex;flex-direction:column;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));animation:none;}
+  #screen-trip .trip-back{flex:0 0 auto;margin:0;}
+  #screen-trip #tripGate{flex:0 0 auto;}
   #tripErr{color:#c0392b;font-size:13px;min-height:18px;margin-bottom:8px;}
 </style>
 </head>
